@@ -205,3 +205,4 @@ vless://UUID@vercel.com:443?encryption=none&security=tls&sni=vercel.com&type=xht
 ## License
 
 MIT.
+update deploy
